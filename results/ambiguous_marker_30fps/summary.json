@@ -1,0 +1,27 @@
+{
+  "input": "ambiguous_marker_30fps.mp4",
+  "frames": 90,
+  "decoded_size_px": [
+    320,
+    320
+  ],
+  "median_fps": 30.00030000299998,
+  "max_gap_s": 0.033334000000000086,
+  "half_turn_limit_rpm": 899.9820003599905,
+  "conservative_bound_limit_rpm": 809.9838003239914,
+  "independent_bound_rpm": 220,
+  "physical_time_asserted": true,
+  "valid_frames": 89,
+  "missing_frames": 0,
+  "ambiguous_frames": 1,
+  "roi": null,
+  "requested_center_px": null,
+  "window_s": 0.4,
+  "red_min": 110,
+  "dominance": 55,
+  "min_area": 12,
+  "status": "stopped",
+  "reason": "Missing or ambiguous marker: no phase bridging, no speed estimate.",
+  "average_apparent_rpm": null,
+  "conditional_physical_rpm": null
+}

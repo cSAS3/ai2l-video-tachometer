@@ -1,0 +1,18 @@
+Python 3.13.5 | NumPy 2.3.5 | OpenCV 4.13.0
+ffmpeg version 7.1.5-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
+PASS forward_180_30fps: conditional, apparent RPM=180.00613337892182, local RMSE=None
+PASS forward_1200_30fps: apparent_only, apparent RPM=-599.992730956294, local RMSE=None
+PASS reverse_600_30fps: conditional, apparent RPM=-599.992730956294, local RMSE=None
+PASS forward_1200_120fps: conditional, apparent RPM=1200.0076294128055, local RMSE=None
+PASS ramp_120_to_600_60fps: conditional, apparent RPM=358.6795017673672, local RMSE=0.015878089420906828
+PASS ramp_vfr: conditional, apparent RPM=357.3341048690305, local RMSE=1.0431384675467277
+PASS missing_marker_30fps: stopped, apparent RPM=None, local RMSE=None
+PASS ambiguous_marker_30fps: stopped, apparent RPM=None, local RMSE=None
+PASS tilted_30fps: stopped, apparent RPM=None, local RMSE=None
+PASS 90 decoded frames byte-identical, same presentation times; SHA256 75abffb497a3daf08b13a1c199291c67d493e5411454afa0046102b4e278e267
+PASS no_bound: independent speed bound not supplied
+PASS no_time: capture-time scale not confirmed
+PASS unsafe_bound: independent speed bound too high for frame gaps
+PASS contradictory_bound: observed step exceeds declared bound (+0.01 turn tolerance)
+PASS variable-frame-interval case uses actual timestamps and larger maximum gap
+PASS manual center, ROI, selected interval

@@ -1,0 +1,36 @@
+{
+  "input": "ramp_120_to_600_60fps.mp4",
+  "frames": 180,
+  "decoded_size_px": [
+    320,
+    320
+  ],
+  "median_fps": 59.998800023999564,
+  "max_gap_s": 0.0166670000000001,
+  "half_turn_limit_rpm": 1799.964000719975,
+  "conservative_bound_limit_rpm": 1619.9676006479774,
+  "independent_bound_rpm": 650,
+  "physical_time_asserted": true,
+  "valid_frames": 180,
+  "missing_frames": 0,
+  "ambiguous_frames": 0,
+  "roi": null,
+  "requested_center_px": null,
+  "window_s": 0.4,
+  "red_min": 110,
+  "dominance": 55,
+  "min_area": 12,
+  "status": "conditional",
+  "reason": "",
+  "average_apparent_rpm": 358.6795017673672,
+  "conditional_physical_rpm": 358.6795017673672,
+  "center_px": [
+    160.03261493371397,
+    159.9919695134812
+  ],
+  "median_radius_px": 100.01430134309832,
+  "radius_relative_rms": 0.0013439155740066686,
+  "radius_relative_max": 0.0036752563156435846,
+  "max_observed_step_turn": 0.16622311918609256,
+  "local_estimates": 156
+}
